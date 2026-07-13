@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyHelp AI</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            <span>StudyHelp AI</span>
+
+        </div>
+
+        <ul>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#features">Features</a></li>
+
+            <li><a href="#how">How It Works</a></li>
+
+            <li><a href="#chatbot">Chatbot</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-left">
+
+            <h1>
+                Your Smart
+                <span>Study Assistant</span>
+            </h1>
+
+            <p>
+
+                StudyHelp AI is an intelligent chatbot that helps students
+                understand concepts, solve doubts, write assignments,
+                practice coding and answer academic questions instantly.
+
+            </p>
+
+            <button id="launchBtn">
+
+                Launch Chatbot
+
+            </button>
+
+            <div class="creator">
+
+                <h3>Created By</h3>
+
+                <h2>Ananya Dhote</h2>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/4712/4712027.png">
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="about">
+
+        <h2>About StudyHelp AI</h2>
+
+        <p>
+
+            StudyHelp AI is designed to provide students with instant academic
+            support using Artificial Intelligence.
+
+            Whether you need help with programming,
+            mathematics, science, assignments or general knowledge,
+            StudyHelp AI is available anytime.
+
+        </p>
+
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+
+    <section id="features">
+
+        <h2>Features</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <i class="fa-solid fa-book"></i>
+
+                <h3>Study Help</h3>
+
+                <p>Understand concepts easily with AI explanations.</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-code"></i>
+
+                <h3>Coding Help</h3>
+
+                <p>Python, Java, HTML, CSS and more.</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-calculator"></i>
+
+                <h3>Math Solver</h3>
+
+                <p>Get quick mathematical solutions.</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-file-lines"></i>
+
+                <h3>Assignments</h3>
+
+                <p>Generate reports, essays and summaries.</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-earth-asia"></i>
+
+                <h3>General Knowledge</h3>
+
+                <p>Ask anything and learn something new.</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-bolt"></i>
+
+                <h3>Fast AI</h3>
+
+                <p>Instant responses powered by Artificial Intelligence.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= HOW ================= -->
+
+    <section id="how" class="how">
+
+        <h2>How It Works</h2>
+
+        <div class="steps">
+
+            <div class="step">
+
+                <span>1</span>
+
+                <h3>Launch</h3>
+
+                <p>Click the Launch Chatbot button.</p>
+
+            </div>
+
+            <div class="step">
+
+                <span>2</span>
+
+                <h3>Ask</h3>
+
+                <p>Type any academic or coding question.</p>
+
+            </div>
+
+            <div class="step">
+
+                <span>3</span>
+
+                <h3>Learn</h3>
+
+                <p>Receive an AI-generated response instantly.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CHATBOT ================= -->
+
+    <section id="chatbot">
+
+        <div class="chat-container" id="chatSection">
+
+            <h2>
+
+                <i class="fa-solid fa-robot"></i>
+
+                StudyHelp AI Chatbot
+
+            </h2>
+
+            <div id="chat-box">
+
+            </div>
+
+            <div class="input-area">
+
+                <input
+                    type="text"
+                    id="message"
+                    placeholder="Ask your question...">
+
+                <button onclick="sendMessage()">
+
+                    Send
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h2>StudyHelp AI</h2>
+
+        <p>
+
+            Helping Students Learn Smarter with Artificial Intelligence.
+
+        </p>
+
+        <p>
+
+            Developed By <strong>Ananya Dhote</strong>
+
+        </p>
+
+        <p>
+
+            © 2026 StudyHelp AI. All Rights Reserved.
+
+        </p>
+
+    </footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
